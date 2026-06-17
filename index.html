@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NISHANTH Website Login</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body{
+            margin:0;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            min-height:100vh;
+            background:linear-gradient(135deg,#0f172a,#1e3a8a,#7c3aed);
+            overflow:hidden;
+            font-family:Arial,sans-serif;
+        }
+
+        /* Animated circles */
+        .circle{
+            position:absolute;
+            border-radius:50%;
+            background:rgba(255,255,255,0.1);
+            animation:float 8s infinite ease-in-out;
+        }
+
+        .c1{
+            width:250px;
+            height:250px;
+            top:-50px;
+            left:-50px;
+        }
+
+        .c2{
+            width:180px;
+            height:180px;
+            bottom:50px;
+            right:50px;
+            animation-delay:2s;
+        }
+
+        .c3{
+            width:120px;
+            height:120px;
+            top:70%;
+            left:20%;
+            animation-delay:4s;
+        }
+
+        @keyframes float{
+            50%{
+                transform:translateY(-30px);
+            }
+        }
+
+        .login-box{
+            width:350px;
+            padding:40px;
+            background:rgba(255,255,255,0.1);
+            border-radius:25px;
+            backdrop-filter:blur(15px);
+            box-shadow:0 0 30px rgba(0,0,0,0.4);
+            text-align:center;
+            color:white;
+            z-index:1;
+        }
+
+        h1{
+            margin-bottom:10px;
+            font-size:38px;
+        }
+
+        p{
+            color:#ddd;
+        }
+
+        input{
+            width:100%;
+            padding:15px;
+            margin-top:15px;
+            border:none;
+            border-radius:12px;
+            outline:none;
+            font-size:16px;
+        }
+
+        button{
+            width:100%;
+            padding:15px;
+            margin-top:20px;
+            border:none;
+            border-radius:12px;
+            background:#00d4ff;
+            color:white;
+            font-size:18px;
+            cursor:pointer;
+            transition:0.4s;
+        }
+
+        button:hover{
+            transform:scale(1.05);
+            background:#0099ff;
+        }
+
+        #message{
+            margin-top:15px;
+            color:#ff7070;
+        }
+    </style>
+</head>
+<body>
+
+<div class="circle c1"></div>
+<div class="circle c2"></div>
+<div class="circle c3"></div>
+
+<div class="login-box">
+    <h1>NISHANTH</h1>
+    <p>Welcome Back</p>
+
+    <input type="text" id="username" placeholder="Username">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

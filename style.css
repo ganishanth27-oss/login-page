@@ -1,0 +1,174 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    height:100vh;
+    background:linear-gradient(to top,#091540,#000814);
+}
+
+/* Moon */
+.moon{
+    width:100px;
+    height:100px;
+    background:white;
+    border-radius:50%;
+    position:absolute;
+    top:50px;
+    right:100px;
+    box-shadow:0 0 60px white;
+}
+
+/* Stars */
+.star{
+    width:5px;
+    height:5px;
+    background:white;
+    border-radius:50%;
+    position:absolute;
+    animation:blink 2s infinite;
+}
+
+.s1{top:100px;left:100px;}
+.s2{top:180px;left:400px;}
+.s3{top:90px;left:800px;}
+.s4{top:250px;left:1000px;}
+
+@keyframes blink{
+    50%{
+        opacity:0.2;
+    }
+}
+
+/* Clouds */
+
+.cloud{
+    width:150px;
+    height:50px;
+    background:white;
+    border-radius:50px;
+    position:absolute;
+    opacity:.4;
+    animation:moveCloud 20s linear infinite;
+}
+
+.cloud1{
+    top:120px;
+}
+
+.cloud2{
+    top:200px;
+    animation-duration:30s;
+}
+
+@keyframes moveCloud{
+    from{
+        left:-200px;
+    }
+    to{
+        left:120%;
+    }
+}
+
+/* Mountains */
+
+.mountain{
+    position:absolute;
+    bottom:0;
+    width:0;
+    height:0;
+    border-left:250px solid transparent;
+    border-right:250px solid transparent;
+    border-bottom:350px solid #1e3a5f;
+}
+
+.left{
+    left:100px;
+}
+
+.right{
+    right:100px;
+}
+
+/* Trees */
+
+.tree{
+    position:absolute;
+    bottom:120px;
+    width:20px;
+    height:80px;
+    background:brown;
+}
+
+.tree::before{
+    content:"";
+    position:absolute;
+    bottom:50px;
+    left:-25px;
+    width:70px;
+    height:70px;
+    background:green;
+    border-radius:50%;
+}
+
+.tree1{
+    left:250px;
+}
+
+.tree2{
+    right:250px;
+}
+
+/* House */
+
+.house{
+    width:150px;
+    height:120px;
+    background:#ffcc80;
+    position:absolute;
+    bottom:50px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.roof{
+    width:0;
+    height:0;
+    border-left:90px solid transparent;
+    border-right:90px solid transparent;
+    border-bottom:80px solid red;
+    position:absolute;
+    top:-80px;
+    left:-15px;
+}
+
+/* Name */
+
+.center-content{
+    position:absolute;
+    top:40%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    animation:float 4s ease-in-out infinite;
+}
+
+.center-content h1{
+    color:#00e5ff;
+    font-size:80px;
+    text-shadow:0 0 30px cyan;
+}
+
+.center-content p{
+    color:white;
+    font-size:25px;
+}
+
+@keyframes float{
+    50%{
+        transform:translate(-50%,-60%);
+    }
+}

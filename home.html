@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NISHANTH Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    height:100vh;
+    background:linear-gradient(to top,#041c32,#0d6efd);
+}
+
+/* Moon */
+.moon{
+    width:100px;
+    height:100px;
+    background:white;
+    border-radius:50%;
+    position:absolute;
+    top:50px;
+    right:100px;
+    box-shadow:0 0 50px white;
+}
+
+/* Stars */
+.star{
+    width:5px;
+    height:5px;
+    background:white;
+    border-radius:50%;
+    position:absolute;
+    animation:blink 2s infinite;
+}
+
+@keyframes blink{
+    50%{
+        opacity:0.2;
+    }
+}
+
+/* Clouds */
+.cloud{
+    width:180px;
+    height:60px;
+    background:white;
+    border-radius:50px;
+    opacity:.5;
+    position:absolute;
+    animation:cloudMove 25s linear infinite;
+}
+
+.cloud1{
+    top:100px;
+}
+
+.cloud2{
+    top:180px;
+    animation-duration:35s;
+}
+
+@keyframes cloudMove{
+    from{
+        left:-250px;
+    }
+    to{
+        left:120%;
+    }
+}
+
+/* Birds */
+.bird{
+    position:absolute;
+    color:white;
+    font-size:35px;
+    animation:fly 15s linear infinite;
+}
+
+@keyframes fly{
+    from{
+        left:-100px;
+    }
+    to{
+        left:120%;
+    }
+}
+
+/* Mountains */
+.mountain{
+    position:absolute;
+    bottom:120px;
+    width:0;
+    height:0;
+    border-left:250px solid transparent;
+    border-right:250px solid transparent;
+    border-bottom:300px solid #355c7d;
+}
+
+.left{
+    left:50px;
+}
+
+.right{
+    right:50px;
+}
+
+/* River */
+.river{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:120px;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+    animation:wave 2s infinite alternate;
+}
+
+@keyframes wave{
+    from{
+        filter:brightness(1);
+    }
+    to{
+        filter:brightness(1.3);
+    }
+}
+
+/* Rocket */
+.rocket{
+    position:absolute;
+    font-size:50px;
+    animation:rocketMove 8s infinite ease-in-out;
+}
+
+@keyframes rocketMove{
+    0%{
+        top:70%;
+        left:10%;
+    }
+
+    50%{
+        top:20%;
+        left:70%;
+    }
+
+    100%{
+        top:70%;
+        left:10%;
+    }
+}
+
+/* Butterflies */
+.butterfly{
+    position:absolute;
+    font-size:30px;
+    animation:butterfly 10s infinite linear;
+}
+
+@keyframes butterfly{
+    from{
+        left:-50px;
+    }
+
+    to{
+        left:110%;
+    }
+}
+
+/* Name */
+.center{
+    position:absolute;
+    top:40%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+}
+
+.center h1{
+    color:#00ffff;
+    font-size:90px;
+    text-shadow:0 0 30px cyan;
+    animation:float 3s infinite ease-in-out;
+}
+
+.center p{
+    color:white;
+    font-size:28px;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-20px);
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="moon"></div>
+
+<div class="star" style="top:80px;left:120px"></div>
+<div class="star" style="top:150px;left:500px"></div>
+<div class="star" style="top:90px;left:900px"></div>
+
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+
+<div class="bird" style="top:200px;">🐦</div>
+
+<div class="butterfly" style="top:500px;">🦋</div>
+
+<div class="rocket">🚀</div>
+
+<div class="mountain left"></div>
+<div class="mountain right"></div>
+
+<div class="center">
+    <h1>NISHANTH</h1>
+    <p>Welcome To My Website</p>
+</div>
+
+<div class="river"></div>
+
+</body>
+</html>
